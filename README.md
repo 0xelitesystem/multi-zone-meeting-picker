@@ -1,8 +1,8 @@
-# Timezone Converter
+# Multi-Zone Meeting Picker
 
 A single-file world clock and meeting planner. Track the current time across any set of zones, then pick a moment to see it everywhere at once and find the working-hours overlap for a call.
 
-**Live demo:** https://0xelitesystem.github.io/timezone-converter/
+**Live demo:** https://0xelitesystem.github.io/multi-zone-meeting-picker/
 
 ## Use
 
@@ -27,8 +27,8 @@ Everything runs in your browser. There is no server, no analytics, and no networ
 ## Run locally
 
 ```
-git clone https://github.com/0xelitesystem/timezone-converter.git
-cd timezone-converter
+git clone https://github.com/0xelitesystem/multi-zone-meeting-picker.git
+cd multi-zone-meeting-picker
 ```
 
 Then open `index.html` in any browser, or serve the folder:
