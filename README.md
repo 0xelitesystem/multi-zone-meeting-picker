@@ -54,4 +54,4 @@ MIT. See [LICENSE](LICENSE).
 ## Related
 
 - [unix-timestamp-converter](https://github.com/0xelitesystem/unix-timestamp-converter) - convert epoch seconds and milliseconds to and from human-readable dates.
-- [jwt-inspector](https://github.com/0xelitesystem/jwt-inspector) - decode and inspect JSON Web Tokens locally.
+- [jwt-verify-in-browser](https://github.com/0xelitesystem/jwt-verify-in-browser) - decode and inspect JSON Web Tokens locally.
